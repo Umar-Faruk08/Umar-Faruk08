@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Umar!
+# 👋 Hi, I'm Umar Faruk!
 
-### 💻 Computer Science Student | Blockchain & Web3 Developer | Programmer
+### 💻 Computer Science Student | Blockchain & Web3 Developer | Programmer |AI and Data science
 
 Welcome to my GitHub profile! I'm passionate about programming, blockchain technology, and decentralized application development. I enjoy exploring new technologies and building practical projects to improve my development skills.
 
@@ -15,6 +15,7 @@ Welcome to my GitHub profile! I'm passionate about programming, blockchain techn
 - 🌐 Building Decentralized Applications (DApps).
 - 📚 Practicing Java, Python, and Data Structures.
 - 🎯 Continuously learning and improving my technical skills.
+- 
 
 ---
 
